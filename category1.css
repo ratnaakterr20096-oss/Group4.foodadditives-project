@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+} 
+/* header */
+header{
+  height: 60px;
+  width: 100%;
+  background:#32615a ;
+  display: flex;
+  align-items: center;
+}
+.container{
+  width: 90%;
+  margin: 0 auto;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+nav ul li{
+  display: inline-block;
+  text-transform: uppercase;
+  padding: 20px;
+}
+nav ul li a{
+  color: antiquewhite;
+  padding: 6px;
+  text-decoration:none ;
+  transition:1.5s ;
+}
+nav ul li a:hover{
+color:black; 
+}
+.active{
+ background-color:orangered;
+}
+
+.logo{
+font-weight: bold;
+cursor: pointer;
+font-size: 40px;
+color: whitesmoke;
+}
+.logo span{
+  color: orangered;
+}
+.content{
+  position: absolute;
+  color: white;
+  top: 30%;
+  left: 15%;
+}
+/* General Styles */
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin:0;
+     padding:0;
+     background:#f5f5f5;
+    }
+h1 {
+    text-align:center; 
+    color:orangered;
+     margin-top:50px;
+     margin-bottom: 50px;
+}
+h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: large;
+  color: rgb(24, 97, 180);
+}
+
+/* Featured Categories */
+.features {
+     
+     max-width:2200px;
+      margin:30px auto;
+       padding:0 20px; 
+    }
+.feature-boxes { 
+    display:grid;
+     grid-template-columns:repeat(2,1fr);
+      gap:20px;
+      max-width: 800px;
+      margin: auto;
+     }
+.box { 
+    background:white; 
+    padding:20px;
+     border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+       text-align:center; 
+       transition:transform .2s, box-shadow .2s;
+     }
+.box:hover {
+     transform:translateY(-5px);
+      box-shadow:0 6px 14px rgba(0,0,0,0.15);
+      background-color: aliceblue;
+     }
+.box img {
+     width:90px;
+      height:90px;
+       margin-bottom:12px;
+     }
+.box h3 {
+     margin:8px 0;
+     }
+.box p {
+     font-size:14px;
+      color:#555;
+       margin-bottom:10px;
+     }
+.btn { display:inline-block;
+     padding:6px 12px;
+      background:#007bff; 
+      color:white;
+       text-decoration:none; 
+       border-radius:6px;
+     }
+.btn:hover {
+     background:#0056b3;
+     }
+
+footer{
+            background-color: #32615a;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+            border-radius: 10px;
+            margin-bottom: 0px;
+        }
+        footer p{
+  text-align: center;
+  margin-left: 32%;
+ }       
+    
+  

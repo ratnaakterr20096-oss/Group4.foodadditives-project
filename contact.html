@@ -1,0 +1,76 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Contact | FoodAddix</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Food<span>Addix</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about additives.html">ABOUT ADDITIVES</a></li>
+        <li><a href="category1.html">CATEGORY</a></li>
+        <li><a href="MSI.html">MSI CALCULATOR</a></li>
+        <li><a href="contact.html" class="active">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="contact-container">
+      <h2>Contact <span>Us</span></h2>
+      <p>Have questions or suggestions about additives? Send us a message ,thank you!</p>
+
+      <div class="contact-card">
+
+        <!-- Left: Contact Form -->
+        <div class="form-left">
+          <form action="https://formspree.io/f/myzlgadg" method="POST" id="contactForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required="">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required="">
+
+             <label for="questions" class="questions">Select Your Query Type:</label>
+              <select id="questions" name="questions">
+               <option value="genereal">General Question</option>
+               <option value="specific">Ask About a Specific Additives?</option>
+                <option value="side effect">Report a Side Effect</option>
+                <option value="feedback">Website Feedback</option>
+                 </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write message..." rows="4" required=""></textarea>
+
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+
+        <!-- Right: Contact Info -->
+        <div class="info-right">
+          <h3>Contact Information</h3>
+          <p><strong>Address:</strong> Bangladesh Agricultural University, Mymensingh</p>
+          <p><strong>Email:</strong> ratnaridybelynowshin.fet@bau.edu.bd</p>
+          <p><strong>Phone:</strong> +8801XXXXXXXX</p>
+          <p><strong>Open for:</strong> Sat - Thu: 10:00 AM - 10:00 PM</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FoodAddix | Designed ratna ridy bely nowshin | Food Engineering Students</p>
+  </footer>
+
+
+
+</body></html>

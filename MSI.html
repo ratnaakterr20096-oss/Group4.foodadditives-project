@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>ADI Calculator</title>
+  <style>
+    body {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    header{
+  height: 70px;
+  width: 100%;
+  background: #32615a ;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  
+}
+.container{
+  width: 90%;
+  margin: 0 auto;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+ 
+}
+nav ul li{
+  display: inline-block;
+  text-transform: uppercase;
+  padding: 20px;
+}
+nav ul li a{
+  color: antiquewhite;
+  padding: 6px;
+  text-decoration:none ;
+  transition:1.5s ;
+}
+nav ul li a:hover{
+color:black; 
+}
+.active{
+  background-color: orangered;
+}
+.logo{
+font-weight: bold;
+cursor: pointer;
+font-size: 40px;
+color: whitesmoke;
+}
+.logo span{
+  color: orangered;
+}
+
+    h2 {
+      color: darkslategray;
+    }
+
+    .container2 {
+      gap: 30px;
+      justify-content: center;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 15px;
+      display: flex;
+    }
+
+    .left-box,
+    .right-box {
+      background-color: #f3f3f3;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      width: 260px;
+      padding: 8px 12px;
+      background: darkslategray;
+      color: #fff;
+      border: 0;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .result {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    label {
+      font-size: 14px;
+      display: block;
+      margin-bottom: 3px;
+      font-weight: 600;
+    }
+
+    .red-text {
+      color: red;
+      font-weight: bold;
+    }
+    footer{
+            background-color: #32615a;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+            border-radius: 10px;
+            margin-bottom: 0px;
+        }
+        footer p{
+  text-align: center;
+  margin-left: 32%;
+ }       
+  </style>
+</head>
+
+<body>
+   <header>
+    <div class="container">
+<h1 class="logo">Food<span>AddiX</span></h1> 
+<nav>
+<ul class="nav-list">
+ <li><a href="index.html" >HOME</a></li>
+ <li><a  href="about additives.html" >About Additives</a></li>
+ <li><a href="category1.html"  >Category</a></li>
+ <li><a  href="MSI.html" class="active">MSI Calculator</a></li>
+ <li><a href="contact.html" >CONTACT</a></li>
+</ul>
+</nav>
+</div>
+</header>
+  <div class="container2">
+    <div class="left-box">
+      <h2>Check Your Maximum Safe Intake(<span class="red-text">MSI</span>)</h2>
+      <p>Find out if your aspertame is safe or unsafe.</p>
+
+
+      <label for="bweight">Body Weight (kg):</label>
+      <input type="number" name="bweight" id="bweight" placeholder="Enter Your Weight">
+      <br><br>
+      <label for="adi">Acceptable Daily Intake(ADI) (mg/kg/day)</label>
+      <input type="number" id="adi" name="adi" placeholder="Enter Your ADI">
+      <button onclick="calculateMSI()">Calculate MSI</button>
+    </div>
+
+    <div class="right-box">
+      <p id="result">Your MSI:--</p>
+      <p id="category">MSI category:--</p>
+    </div>
+  </div>
+
+  <script>
+    function calculateMSI() {
+      let bweight, adi;
+      bweight = document.getElementById("bweight").value;
+
+      adi = document.getElementById("adi").value;
+
+      let msi = bweight * adi;          // mg/day
+
+      msi = msi.toFixed(1);
+      document.getElementById("result").innerText = "Your MSI:" + msi + 'mg/day';
+
+      let category;
+      if (msi <= 0) {
+        category = "please enter values";
+      }
+      else if (msi < 50) {
+        category = "Low";
+      }
+      else if (msi < 200) {
+        category = "Moderate";
+      }
+      else {
+        category = "High";
+      }
+
+      document.getElementById("category").innerText = "MSI category:" + category;
+    }
+  </script>
+
+  <footer>
+        <div class="container">
+            <p>© 2025 FoodAddix | Designed ratna ridy bely nowshin | Food Engineering Students  </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
